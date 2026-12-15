@@ -149,3 +149,5 @@ def hitung_kasir(harga_dasar:int, jumlah_tiket:int, member:bool):
 
     return subtotal , nominal, total_bayar
 
+nama_pesawat = ""
+
